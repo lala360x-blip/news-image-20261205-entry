@@ -180,8 +180,8 @@ def build():
             scale -= 1
         draw_text(x + (pw - text_width(title, scale)) // 2, y + ph - 92,
                   title, scale, WHITE)
-        draw_text(x + (pw - text_width(sub, 4)) // 2, y + ph - 52,
-                  sub, 4, ACCENTS[i])
+        draw_text(x + (pw - text_width(sub, 5)) // 2, y + ph - 57,
+                  sub, 5, ACCENTS[i])
 
 
 def chunk(tag, data):
